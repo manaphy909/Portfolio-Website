@@ -1,5 +1,6 @@
 interface Project {
   title: string;
+  logo?: string;
   role: string;
   team_size: number;
   time_spent: number;

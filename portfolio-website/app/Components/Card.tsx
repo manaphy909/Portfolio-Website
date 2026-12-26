@@ -9,9 +9,7 @@ interface CardProp {
 
 function Card({ title, description, thumbnail, focus }: CardProp) {
   return (
-    <div
-      className={`container bg-amber-600 rounded ${focus ? "min-h-100 min-w-200" : "min-h-100 min-w-100"}`}
-    >
+    <div className={`container bg-amber-600 rounded`}>
       <div id="title">
         <h1>{title}</h1>
       </div>
