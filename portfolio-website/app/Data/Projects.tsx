@@ -1,69 +1,87 @@
-interface Project {
+export interface Project {
   title: string;
   logo?: string;
   role: string;
   team_size: number;
-  time_spent: number;
+  time_spent: string;
   about_description: string;
-  contributions: string;
+  contributions: string[];
   thumbnail: string;
+  gameplay?: string;
+  url: string;
 }
 
-const projects: Project[] = [
+export const ProjectData: Project[] = [
   {
-    title: "project 1",
-    role: "tech designer",
+    title: "Mania Maker",
+    role: "Systems Designer, Behavior Programmer",
     team_size: 4,
-    time_spent: 5,
-    about_description: "something",
-    contributions: "i did stuff",
-    thumbnail: "/Images/chiikawa.png",
+    time_spent: "4 months",
+    about_description:
+      "Built scene management, GLFW window handling, and JSON save/load/delete serialization for a custom C++ engine developed with a 4-person cohort team",
+    contributions: [
+      "Designed entity behavior and stat frameworks (inventory, health, weapons) supporting modular player and enemy mechanics.",
+      "Implemented automated build verification via GitHub Actions alongside telemetry and test harnesses (entity snapshots, FPS tracking, behavior simulations) to catch regressions early.",
+      "Led quarterly milestone reviews with faculty to incorporate feedback and direct upcoming engineering and design priorities.",
+    ],
+    thumbnail: "/Images/ManiaMaker.png",
+    url: "/Portfolio/ManiaMaker",
   },
   {
-    title: "project 2",
-    role: "tech designer",
-    team_size: 4,
-    time_spent: 5,
-    about_description: "something",
-    contributions: "i did stuff",
-    thumbnail: "/Images/chiikawa.png",
+    title: "Blastphemy",
+    role: "Gameplay/Physics/Animation Developer",
+    team_size: 5,
+    time_spent: "2 months",
+    about_description:
+      "Developed gameplay mechanics, physics systems, and animation logic in a cohort project with a cross-disciplinary 5-person team.",
+    contributions: [
+      "Built adjustable-force/direction projectile physics, landing-trajectory indicators, and responsive collision/UI feedback.",
+      "Implemented shared-keyboard local two-player combat and PaperZD animation state graphs/transitions.",
+      "Created test dummy actors and collision/hit scenarios to validate mechanics and gameplay feel.",
+    ],
+    thumbnail: "/Images/Blastphemy.png",
+    url: "/Portfolio/Blastphemy",
   },
   {
-    title: "project 3",
-    role: "tech designer",
-    team_size: 4,
-    time_spent: 5,
-    about_description: "something",
-    contributions: "i did stuff",
-    thumbnail: "/Images/chiikawa.png",
+    title: "I.P.E.S",
+    role: "Systems Designer, Mechanics Programmer",
+    team_size: 5,
+    time_spent: "4 days",
+    about_description:
+      "Rapidly prototyped core simulation mechanics in a 4-day jam alongside artists and developers, with a cross-disciplinary 5-person team",
+    contributions: [
+      "Engineered Unity NavMesh pathfinding, behavior trees, and domino-effect player instructions for dynamic AI roaming and task prioritization.",
+      "Built character-state architecture, event-driven collisions, and timer-based cooldowns to prevent conflicting status updates.",
+    ],
+    thumbnail: "/Images/IPES.png",
+    url: "/Portfolio/IPES",
   },
   {
-    title: "project 4",
-    role: "tech designer",
-    team_size: 4,
-    time_spent: 5,
-    about_description: "something",
-    contributions: "i did stuff",
-    thumbnail: "/Images/chiikawa.png",
+    title: "Grand Groove Gala",
+    role: "Lead Programmer",
+    team_size: 7,
+    time_spent: "2 days",
+    about_description:
+      "Delivered a multi-level rhythm/grid game with VFX and audio from concept to release within 48 hours with a cross-disciplinary 7-person team.",
+    contributions: [
+      "Built RuleTile grid systems and intuitive asset-spawning interfaces so teammates could place and iterate on content easily.",
+      "Engineered tick-based beat synchronization and tag-driven object-oriented architecture for maintainable feature expansion.",
+    ],
+    thumbnail: "/Images/GrandGrooveGala.webp",
+    url: "/Portfolio/GrandGrooveGala",
   },
   {
-    title: "project 5",
-    role: "tech designer",
+    title: "Astral Assistant",
+    role: "Lead Programmer",
     team_size: 4,
-    time_spent: 5,
-    about_description: "something",
-    contributions: "i did stuff",
-    thumbnail: "/Images/chiikawa.png",
-  },
-  {
-    title: "project 6",
-    role: "tech designer",
-    team_size: 4,
-    time_spent: 5,
-    about_description: "something",
-    contributions: "i did stuff",
-    thumbnail: "/Images/chiikawa.png",
+    time_spent: "4 months",
+    about_description:
+      "Scoped, designed, developed, and delivered a semester-long game on a custom C++ engine with a 4-person cohort team.",
+    contributions: [
+      "Refactored entity architecture, rendering/graphics systems, and scene management to provide teammates a clean, extensible foundation.",
+      "Implemented matrix-math box/mouse collision detection, resolution-scalable inputs, and QA-driven refinements for microgames and quick-time events.",
+    ],
+    thumbnail: "/Images/AstralAssistant.png",
+    url: "/Portfolio/AstralAssistant",
   },
 ];
-
-export default projects;

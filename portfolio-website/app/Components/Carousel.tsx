@@ -1,9 +1,9 @@
 "use client";
 import Card from "./Card";
-import projects from "../Data/Projects";
+import { ProjectData } from "../Data/Projects";
 import { useState } from "react";
 
-type CarouselProps = { projectList: typeof projects };
+type CarouselProps = { projectList: typeof ProjectData };
 
 function Carousel({ projectList }: CarouselProps) {
   const size = projectList.length;
@@ -18,7 +18,7 @@ function Carousel({ projectList }: CarouselProps) {
   const handlePrev = () => setCurrIndex((prev) => (prev - 1 + size) % size);
 
   return (
-    <div className="container mx-auto flex max-w-7xl items-center justify-center gap-6">
+    <div className="flex w-full items-center justify-center gap-6 px-8">
       <button
         onClick={handlePrev}
         className="z-20 rounded-full bg-gray-200 p-2 shadow hover:bg-gray-300"
@@ -39,7 +39,7 @@ function Carousel({ projectList }: CarouselProps) {
         </svg>
       </button>
 
-      <div className="relative flex h-96 w-full items-center justify-center overflow-hidden">
+      <div className="relative flex h-208 w-full items-center justify-center overflow-hidden">
         {projectList.map((project, index) => {
           const isCenter = index === currIndex;
           const isPrev = index === prevIndex;
@@ -49,9 +49,9 @@ function Carousel({ projectList }: CarouselProps) {
           if (isCenter) {
             positionClasses = "translate-x-0 scale-150 opacity-100 z-10";
           } else if (isPrev) {
-            positionClasses = "-translate-x-100 scale-75 opacity-60 z-0";
+            positionClasses = "-translate-x-150 scale-75 opacity-60 z-0";
           } else if (isNext) {
-            positionClasses = "translate-x-100 scale-75 opacity-60 z-0";
+            positionClasses = "translate-x-150 scale-75 opacity-60 z-0";
           }
 
           return (
@@ -59,12 +59,7 @@ function Carousel({ projectList }: CarouselProps) {
               key={project.title}
               className={`absolute transition-all duration-500 ease-in-out ${positionClasses}`}
             >
-              <Card
-                title={project.title}
-                description={project.about_description}
-                thumbnail={project.thumbnail}
-                focus={isCenter}
-              />
+              <Card project={project} />
             </div>
           );
         })}
