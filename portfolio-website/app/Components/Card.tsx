@@ -3,10 +3,10 @@ import Image from "next/image";
 
 function Card({ project }: { project: Project }) {
   return (
-    <article className="relative flex w-full max-w-4xl flex-col gap-6 rounded-lg border bg-amber-600 p-6 md:flex-row md:items-center">
+    <article className="relative flex w-full max-w-4xl flex-col gap-6 rounded-lg bg-(--brand-palette-4) border-4 border-(--brand-palette-5) p-6 md:flex-row md:items-center">
       {/* Project Information */}
       <div className="flex flex-1 flex-col justify-between">
-        <div>
+        <div className="text-(--brand-palette-5)">
           <h2 className="text-2xl font-bold sm:text-3xl">{project.title}</h2>
           <h3 className="mt-1 text-lg font-medium text-foreground/90 sm:text-xl">
             {project.role}
@@ -46,7 +46,7 @@ function Card({ project }: { project: Project }) {
 
         <a
           href={project.url || "#"}
-          className="mt-6 inline-flex w-fit items-center rounded-full bg-amber-500 px-4 py-2 text-sm font-semibold transition-transform hover:scale-105"
+          className="mt-6 inline-flex w-fit items-center rounded-full bg-(--brand-palette-5) px-4 py-2 text-sm font-semibold transition-transform hover:scale-105"
         >
           Learn More
         </a>
@@ -54,7 +54,7 @@ function Card({ project }: { project: Project }) {
 
       {/* Project Thumbnail */}
       <div className="w-full shrink-0 md:w-1/2 lg:w-[50%]">
-        <div className="w-full overflow-hidden rounded-md bg-amber-500 border-4 border-amber-500">
+        <div className="w-full overflow-hidden rounded-md border-4 border-(--brand-palette-5)">
           <Image
             src={project.thumbnail}
             alt={project.title}

@@ -1,18 +1,55 @@
 import Carousel from "./Components/Carousel";
-import Image from "next/image";
 import { ProjectData } from "./Data/ProjectData";
+
+function Namecard() {
+  return (
+    <div className="relative flex justify-center items-center w-full h-screen overflow-hidden">
+      <video
+        src="/Videos/HighlightReel.mp4"
+        className="absolute inset-0 w-full h-full object-cover brightness-25"
+        autoPlay
+        muted
+        loop
+        playsInline
+      />
+      <div className="relative z-10 flex flex-col items-center justify-center p-4">
+        <h1 className="text-2xl md:text-4xl font-bold text-(--brand-palette-1) text-center">
+          Zayd Chowdhury
+        </h1>
+        <h2 className="text-x1 md:text-xl text-(--brand-palette-3) text-center p-2">
+          Gameplay Programmer / Tech Designer
+        </h2>
+        <hr className="w-full my-2 h-px border-0 bg-(--brand-palette-5)" />
+        <div className="container flex items-center justify-center space-x-4">
+          <a
+            href="/Portfolio"
+            className="rounded-3xl bg-(--brand-palette-4) text-(--brand-palette-1) px-3 py-2"
+          >
+            Portfolio
+          </a>
+          <a
+            href="/Library"
+            className="rounded-3xl bg-(--brand-palette-4) text-(--brand-palette-1) px-3 py-2"
+          >
+            Library
+          </a>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 function Contact() {
   return (
-    <section className="bg-amber-400 px-6 pb-16 pt-28">
+    <section className="bg-(--brand-palette-1) px-6 pb-16 pt-28">
       <div className="mx-auto max-w-4xl text-center">
-        <h2>Contact Me</h2>
+        <h2 className="text-(--brand-palette-5)">Contact Me</h2>
         <div className="mx-auto mt-10 grid w-full max-w-2xl justify-center items-center gap-6 text-left sm:grid-cols-2">
           <a
             className="group flex w-full max-w-sm min-w-0 items-center gap-4"
             href="manaphy909@gmail.com"
           >
-            <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-amber-500 transition-transform group-hover:scale-105">
+            <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-(--brand-palette-3) transition-transform group-hover:scale-105">
               <svg
                 viewBox="0 0 24 24"
                 aria-hidden="true"
@@ -26,7 +63,7 @@ function Contact() {
                 ></path>
               </svg>
             </span>
-            <span className="min-w-0 truncate text-lg underline underline-offset-2">
+            <span className="min-w-0 truncate text-lg underline underline-offset-2 text-(--brand-palette-5)">
               manaphy909@gmail.com
             </span>
           </a>
@@ -34,7 +71,7 @@ function Contact() {
             className="group flex w-full max-w-sm min-w-0 items-center gap-4"
             href="(626)-215-7223"
           >
-            <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-amber-500 transition-transform group-hover:scale-105">
+            <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-(--brand-palette-3) transition-transform group-hover:scale-105">
               <svg
                 viewBox="0 0 24 24"
                 aria-hidden="true"
@@ -47,7 +84,7 @@ function Contact() {
                 ></path>
               </svg>
             </span>
-            <span className="min-w-0 truncate text-lg underline underline-offset-2">
+            <span className="min-w-0 truncate text-lg underline underline-offset-2 text-(--brand-palette-5)">
               (626)-215-7223
             </span>
           </a>
@@ -55,7 +92,7 @@ function Contact() {
             className="group flex w-full max-w-sm min-w-0 items-center gap-4"
             href="https://www.linkedin.com/in/zayd-chowdhury-00432b2a1/"
           >
-            <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-amber-500 transition-transform group-hover:scale-105">
+            <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-(--brand-palette-3) transition-transform group-hover:scale-105">
               <svg
                 viewBox="0 0 24 24"
                 aria-hidden="true"
@@ -64,7 +101,7 @@ function Contact() {
                 <path d="M5.2 3.5a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4ZM3.3 9.3h3.8V21H3.3V9.3Zm6.1 0h3.6v1.6h.1c.5-.9 1.7-1.9 3.6-1.9 3.8 0 4.5 2.5 4.5 5.8V21h-3.8v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9.4V9.3Z"></path>
               </svg>
             </span>
-            <span className="min-w-0 truncate text-lg underline underline-offset-2">
+            <span className="min-w-0 truncate text-lg underline underline-offset-2 text-(--brand-palette-5)">
               LinkedIn Profile
             </span>
           </a>
@@ -72,7 +109,7 @@ function Contact() {
             className="group flex w-full max-w-sm min-w-0 items-center gap-4"
             href="/resume"
           >
-            <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-amber-500 transition-transform group-hover:scale-105">
+            <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-(--brand-palette-3) transition-transform group-hover:scale-105">
               <svg
                 viewBox="0 0 24 24"
                 aria-hidden="true"
@@ -89,32 +126,13 @@ function Contact() {
                 ></path>
               </svg>
             </span>
-            <span className="min-w-0 truncate text-lg underline underline-offset-2">
+            <span className="min-w-0 truncate text-lg underline underline-offset-2 text-(--brand-palette-5)">
               View My Resume
             </span>
           </a>
         </div>
       </div>
     </section>
-  );
-}
-
-function Namecard() {
-  return (
-    <div className="relative flex justify-center items-center w-full h-screen overflow-hidden">
-      <Image
-        src="/Images/temp_bg.jpg"
-        alt="test"
-        loading="eager"
-        fill
-        className="object-cover brightness-50"
-      />
-      <div className="relative z-10 flex items-center justify-center p-4">
-        <h2 className="text-2xl md:text-4xl font-bold text-white text-center">
-          Zayd Chowdhury
-        </h2>
-      </div>
-    </div>
   );
 }
 

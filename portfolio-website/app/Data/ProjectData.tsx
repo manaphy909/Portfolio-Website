@@ -13,19 +13,18 @@ export interface Project {
 
 export const ProjectData: Project[] = [
   {
-    title: "Mania Maker",
-    role: "Systems Designer, Behavior Programmer",
+    title: "Astral Assistant",
+    role: "Lead Programmer",
     team_size: 4,
     time_spent: "4 months",
     about_description:
-      "Built scene management, GLFW window handling, and JSON save/load/delete serialization for a custom C++ engine developed with a 4-person cohort team",
+      "Scoped, designed, developed, and delivered a semester-long game on a custom C++ engine with a 4-person cohort team.",
     contributions: [
-      "Designed entity behavior and stat frameworks (inventory, health, weapons) supporting modular player and enemy mechanics.",
-      "Implemented automated build verification via GitHub Actions alongside telemetry and test harnesses (entity snapshots, FPS tracking, behavior simulations) to catch regressions early.",
-      "Led quarterly milestone reviews with faculty to incorporate feedback and direct upcoming engineering and design priorities.",
+      "Refactored entity architecture, rendering/graphics systems, and scene management to provide teammates a clean, extensible foundation.",
+      "Implemented matrix-math box/mouse collision detection, resolution-scalable inputs, and QA-driven refinements for microgames and quick-time events.",
     ],
-    thumbnail: "/Images/ManiaMaker.png",
-    url: "/Portfolio/Projects/ManiaMaker",
+    thumbnail: "/Images/AstralAssistant.png",
+    url: "/Portfolio/Projects/AstralAssistant",
   },
   {
     title: "Blastphemy",
@@ -43,18 +42,19 @@ export const ProjectData: Project[] = [
     url: "/Portfolio/Projects/Blastphemy",
   },
   {
-    title: "I.P.E.S",
-    role: "Systems Designer, Mechanics Programmer",
-    team_size: 5,
-    time_spent: "4 days",
+    title: "Mania Maker",
+    role: "Systems Designer, Behavior Programmer",
+    team_size: 4,
+    time_spent: "4 months",
     about_description:
-      "Rapidly prototyped core simulation mechanics in a 4-day jam alongside artists and developers, with a cross-disciplinary 5-person team",
+      "Built scene management, GLFW window handling, and JSON save/load/delete serialization for a custom C++ engine developed with a 4-person cohort team",
     contributions: [
-      "Engineered Unity NavMesh pathfinding, behavior trees, and domino-effect player instructions for dynamic AI roaming and task prioritization.",
-      "Built character-state architecture, event-driven collisions, and timer-based cooldowns to prevent conflicting status updates.",
+      "Designed entity behavior and stat frameworks (inventory, health, weapons) supporting modular player and enemy mechanics.",
+      "Implemented automated build verification via GitHub Actions alongside telemetry and test harnesses (entity snapshots, FPS tracking, behavior simulations) to catch regressions early.",
+      "Led quarterly milestone reviews with faculty to incorporate feedback and direct upcoming engineering and design priorities.",
     ],
-    thumbnail: "/Images/IPES.png",
-    url: "/Portfolio/Projects/IPES",
+    thumbnail: "/Images/ManiaMaker.png",
+    url: "/Portfolio/Projects/ManiaMaker",
   },
   {
     title: "Grand Groove Gala",
@@ -71,17 +71,17 @@ export const ProjectData: Project[] = [
     url: "/Portfolio/Projects/GrandGrooveGala",
   },
   {
-    title: "Astral Assistant",
-    role: "Lead Programmer",
-    team_size: 4,
-    time_spent: "4 months",
+    title: "I.P.E.S",
+    role: "Systems Designer, Mechanics Programmer",
+    team_size: 5,
+    time_spent: "4 days",
     about_description:
-      "Scoped, designed, developed, and delivered a semester-long game on a custom C++ engine with a 4-person cohort team.",
+      "Rapidly prototyped core simulation mechanics in a 4-day jam alongside artists and developers, with a cross-disciplinary 5-person team",
     contributions: [
-      "Refactored entity architecture, rendering/graphics systems, and scene management to provide teammates a clean, extensible foundation.",
-      "Implemented matrix-math box/mouse collision detection, resolution-scalable inputs, and QA-driven refinements for microgames and quick-time events.",
+      "Engineered Unity NavMesh pathfinding, behavior trees, and domino-effect player instructions for dynamic AI roaming and task prioritization.",
+      "Built character-state architecture, event-driven collisions, and timer-based cooldowns to prevent conflicting status updates.",
     ],
-    thumbnail: "/Images/AstralAssistant.png",
-    url: "/Portfolio/Projects/AstralAssistant",
+    thumbnail: "/Images/IPES.png",
+    url: "/Portfolio/Projects/IPES",
   },
 ];
