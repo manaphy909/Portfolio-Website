@@ -8,7 +8,7 @@ export interface Project {
   contributions: string[];
   thumbnail: string;
   gameplay?: string;
-  url: string;
+  url?: string;
 }
 
 export const ProjectData: Project[] = [
@@ -28,6 +28,7 @@ export const ProjectData: Project[] = [
   },
   {
     title: "Blastphemy",
+    logo: "/Images/BlastphemyLogo.png",
     role: "Gameplay/Physics/Animation Developer",
     team_size: 5,
     time_spent: "2 months",
@@ -82,6 +83,5 @@ export const ProjectData: Project[] = [
       "Built character-state architecture, event-driven collisions, and timer-based cooldowns to prevent conflicting status updates.",
     ],
     thumbnail: "/Images/IPES.png",
-    url: "/Portfolio/Projects/IPES",
   },
 ];
