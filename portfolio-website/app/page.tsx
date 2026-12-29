@@ -1,26 +1,6 @@
 import Carousel from "./Components/Carousel";
-import Link from "next/link";
 import Image from "next/image";
 import { ProjectData } from "./Data/ProjectData";
-
-function Header() {
-  return (
-    <header className="text-gray-500 border-b border-blue-600">
-      <div className="container mx-auto flex p-5">
-        <Link href="/">
-          <span className="font-bold text-xl text-blue-400">
-            Zayd Chowdhury
-          </span>
-        </Link>
-        <nav className="ml-auto space-x-4">
-          <Link href="/Portfolio">Portfolio</Link>
-          <Link href="/Library">Library</Link>
-          <Link href="/Contact">Contact</Link>
-        </nav>
-      </div>
-    </header>
-  );
-}
 
 function Contact() {
   return (
@@ -141,7 +121,6 @@ function Namecard() {
 export default function Home() {
   return (
     <div>
-      <Header />
       <Namecard />
       <Carousel projectList={ProjectData} />
       <Contact />
