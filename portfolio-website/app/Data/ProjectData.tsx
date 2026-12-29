@@ -25,7 +25,7 @@ export const ProjectData: Project[] = [
       "Led quarterly milestone reviews with faculty to incorporate feedback and direct upcoming engineering and design priorities.",
     ],
     thumbnail: "/Images/ManiaMaker.png",
-    url: "/Portfolio/ManiaMaker",
+    url: "/Portfolio/Projects/ManiaMaker",
   },
   {
     title: "Blastphemy",
@@ -40,7 +40,7 @@ export const ProjectData: Project[] = [
       "Created test dummy actors and collision/hit scenarios to validate mechanics and gameplay feel.",
     ],
     thumbnail: "/Images/Blastphemy.png",
-    url: "/Portfolio/Blastphemy",
+    url: "/Portfolio/Projects/Blastphemy",
   },
   {
     title: "I.P.E.S",
@@ -54,7 +54,7 @@ export const ProjectData: Project[] = [
       "Built character-state architecture, event-driven collisions, and timer-based cooldowns to prevent conflicting status updates.",
     ],
     thumbnail: "/Images/IPES.png",
-    url: "/Portfolio/IPES",
+    url: "/Portfolio/Projects/IPES",
   },
   {
     title: "Grand Groove Gala",
@@ -68,7 +68,7 @@ export const ProjectData: Project[] = [
       "Engineered tick-based beat synchronization and tag-driven object-oriented architecture for maintainable feature expansion.",
     ],
     thumbnail: "/Images/GrandGrooveGala.webp",
-    url: "/Portfolio/GrandGrooveGala",
+    url: "/Portfolio/Projects/GrandGrooveGala",
   },
   {
     title: "Astral Assistant",
@@ -82,6 +82,6 @@ export const ProjectData: Project[] = [
       "Implemented matrix-math box/mouse collision detection, resolution-scalable inputs, and QA-driven refinements for microgames and quick-time events.",
     ],
     thumbnail: "/Images/AstralAssistant.png",
-    url: "/Portfolio/AstralAssistant",
+    url: "/Portfolio/Projects/AstralAssistant",
   },
 ];

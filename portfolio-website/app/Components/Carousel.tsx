@@ -1,6 +1,6 @@
 "use client";
 import Card from "./Card";
-import { ProjectData } from "../Data/Projects";
+import { ProjectData } from "../Data/ProjectData";
 import { useState } from "react";
 
 type CarouselProps = { projectList: typeof ProjectData };

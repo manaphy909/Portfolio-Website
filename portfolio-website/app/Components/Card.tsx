@@ -1,4 +1,4 @@
-import { Project } from "../Data/Projects";
+import { Project } from "../Data/ProjectData";
 import Image from "next/image";
 
 function Card({ project }: { project: Project }) {

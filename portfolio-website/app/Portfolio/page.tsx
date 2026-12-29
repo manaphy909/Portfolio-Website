@@ -1,5 +1,5 @@
 import Card from "../Components/Card";
-import { ProjectData } from "../Data/Projects";
+import { ProjectData } from "../Data/ProjectData";
 
 export default function Page() {
   return (
