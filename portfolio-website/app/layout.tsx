@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 function Header() {
   return (
     <header className="sticky top-0 z-50 font-bold text-(--brand-palette-5) border-b bg-(--brand-palette-2)">
-      <div className="container mx-auto flex p-5">
+      <div className="container mx-auto flex p-5 font-gaegu ">
         <Link href="/">
           <span className="font-extrabold text-xl text-(--brand-palette-1)">
             Zayd Chowdhury

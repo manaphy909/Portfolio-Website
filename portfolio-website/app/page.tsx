@@ -3,17 +3,18 @@ import { ProjectData } from "./Data/ProjectData";
 
 function Namecard() {
   return (
-    <div className="relative flex justify-center items-center w-full h-screen overflow-hidden">
+    <div className="relative flex justify-center items-center w-full h-screen overflow-hidden font-gaegu">
       <video
         src="/Videos/HighlightReel.mp4"
-        className="absolute inset-0 w-full h-full object-cover brightness-25"
+        preload="metadata"
         autoPlay
         muted
         loop
         playsInline
+        className="absolute inset-0 w-full h-full object-cover brightness-25"
       />
       <div className="relative z-10 flex flex-col items-center justify-center p-4">
-        <h1 className="text-2xl md:text-4xl font-bold text-(--brand-palette-1) text-center">
+        <h1 className="text-2xl md:text-4xl text-(--brand-palette-1) text-center">
           Zayd Chowdhury
         </h1>
         <h2 className="text-x1 md:text-xl text-(--brand-palette-3) text-center p-2">
@@ -41,8 +42,8 @@ function Namecard() {
 
 function Contact() {
   return (
-    <section className="bg-(--brand-palette-1) px-6 pb-16 pt-28">
-      <div className="mx-auto max-w-4xl text-center">
+    <section className="bg-(--brand-palette-1) px-6 p-16">
+      <div className="mx-auto max-w-4xl text-center font-gaegu">
         <h2 className="text-(--brand-palette-5)">Contact Me</h2>
         <div className="mx-auto mt-10 grid w-full max-w-2xl justify-center items-center gap-6 text-left sm:grid-cols-2">
           <a

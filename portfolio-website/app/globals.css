@@ -1,14 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Gaegu&display=swap");
 @import "tailwindcss";
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
-  
-  /*Custom Color Palette*/
-  --brand-palette-1: #a2c4d9;
+
+  /* Custom Color Palette */
+  --brand-palette-1: #77B4DA;
   --brand-palette-2: #f1e3d1;
   --brand-palette-3: #c9d3dd;
-  --brand-palette-4: #f3d8b8;  
+  --brand-palette-4: #f3d8b8;
   --brand-palette-5: #9f866e;
 }
 
@@ -17,6 +18,7 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-gaegu: "Gaegu", sans-serif;
 }
 
 @media (prefers-color-scheme: light) {
@@ -26,8 +28,10 @@
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  }
 }
