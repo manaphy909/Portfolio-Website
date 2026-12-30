@@ -59,8 +59,10 @@ function About() {
         <div className="space-y-4">
           <h2 className="text-2xl md:text-4xl">
             {`As a Computer Science and Game Design student at DigiPen Institute of Technology, 
-            I enjoy tackling technical challenges and translating ideas into functional, scalable solutions. 
-            Through academic projects, game jams, and independent development, 
+            I enjoy tackling technical challenges and translating ideas into functional, scalable solutions.`}
+          </h2>
+          <h2 className="text-2xl md:text-4xl">
+            {`Through academic projects, game jams, and independent development, 
             I have gained experience with software architecture, gameplay systems, debugging, and collaborating with cross-disciplinary teams.`}
           </h2>
           <h2 className="text-2xl md:text-4xl">
@@ -82,7 +84,7 @@ function Contact() {
         <div className="mx-auto mt-10 grid w-full max-w-2xl justify-center items-center gap-6 text-left sm:grid-cols-2">
           <a
             className="group flex w-full max-w-sm min-w-0 items-center gap-4 hover:text-(--brand-palette-1)"
-            href="manaphy909@gmail.com"
+            href="mailto:manaphy909@gmail.com"
           >
             <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl transition-transform">
               <svg
@@ -142,7 +144,9 @@ function Contact() {
           </a>
           <a
             className="group flex w-full max-w-sm min-w-0 items-center gap-4 hover:text-(--brand-palette-1)"
-            href="/resume"
+            href="/Documents/Zayd_Chowdhury_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl transition-transform">
               <svg

@@ -1,3 +1,12 @@
+export const TAG_COLORS: Record<string, string> = {
+  Unity: "#222c36",
+  "Unreal Engine 5": "#465a65",
+  C: "#659ad2",
+  "C++": "#00599c",
+  "C#": "#a179dc",
+  Blueprints: "#759fd4",
+};
+
 export interface Project {
   title: string;
   logo?: string;
@@ -9,6 +18,8 @@ export interface Project {
   thumbnail: string;
   gameplay?: string;
   url?: string;
+  tags: string[];
+  WIP: boolean;
 }
 
 export const ProjectData: Project[] = [
@@ -16,7 +27,7 @@ export const ProjectData: Project[] = [
     title: "Astral Assistant",
     role: "Lead Programmer",
     team_size: 4,
-    time_spent: "4 months",
+    time_spent: "Jan 2026 - Apr 2026",
     about_description:
       "Scoped, designed, developed, and delivered a semester-long game on a custom C++ engine with a 4-person cohort team.",
     contributions: [
@@ -25,13 +36,15 @@ export const ProjectData: Project[] = [
     ],
     thumbnail: "/Images/AstralAssistant.png",
     url: "/Portfolio/Projects/AstralAssistant",
+    tags: ["C++"],
+    WIP: true,
   },
   {
     title: "Blastphemy",
     logo: "/Images/BlastphemyLogo.png",
     role: "Gameplay/Physics/Animation Developer",
     team_size: 5,
-    time_spent: "2 months",
+    time_spent: "Sep 2026 - Nov 2026",
     about_description:
       "Developed gameplay mechanics, physics systems, and animation logic in a cohort project with a cross-disciplinary 5-person team.",
     contributions: [
@@ -41,12 +54,14 @@ export const ProjectData: Project[] = [
     ],
     thumbnail: "/Images/Blastphemy.png",
     url: "/Portfolio/Projects/Blastphemy",
+    tags: ["Unreal Engine 5", "Blueprints"],
+    WIP: false,
   },
   {
     title: "Mania Maker",
     role: "Systems Designer, Behavior Programmer",
     team_size: 4,
-    time_spent: "4 months",
+    time_spent: "Sep 2026 - Dec 2026",
     about_description:
       "Built scene management, GLFW window handling, and JSON save/load/delete serialization for a custom C++ engine developed with a 4-person cohort team",
     contributions: [
@@ -56,12 +71,14 @@ export const ProjectData: Project[] = [
     ],
     thumbnail: "/Images/ManiaMaker.png",
     url: "/Portfolio/Projects/ManiaMaker",
+    tags: ["Unreal Engine 5", "Blueprints"],
+    WIP: false,
   },
   {
     title: "Grand Groove Gala",
     role: "Lead Programmer",
     team_size: 7,
-    time_spent: "2 days",
+    time_spent: "Feb 2026",
     about_description:
       "Delivered a multi-level rhythm/grid game with VFX and audio from concept to release within 48 hours with a cross-disciplinary 7-person team.",
     contributions: [
@@ -70,12 +87,14 @@ export const ProjectData: Project[] = [
     ],
     thumbnail: "/Images/GrandGrooveGala.webp",
     url: "/Portfolio/Projects/GrandGrooveGala",
+    tags: ["Unity", "C#"],
+    WIP: false,
   },
   {
     title: "I.P.E.S",
     role: "Systems Designer, Mechanics Programmer",
     team_size: 5,
-    time_spent: "4 days",
+    time_spent: "Jul 2026",
     about_description:
       "Rapidly prototyped core simulation mechanics in a 4-day jam alongside artists and developers, with a cross-disciplinary 5-person team",
     contributions: [
@@ -83,5 +102,7 @@ export const ProjectData: Project[] = [
       "Built character-state architecture, event-driven collisions, and timer-based cooldowns to prevent conflicting status updates.",
     ],
     thumbnail: "/Images/IPES.png",
+    tags: ["Unity", "C#"],
+    WIP: false,
   },
 ];

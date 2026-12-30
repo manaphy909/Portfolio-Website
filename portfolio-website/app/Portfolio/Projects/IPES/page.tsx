@@ -1,4 +1,4 @@
-import Card from "../../../Components/Card";
+import { Card } from "../../../Components/Card";
 import { ProjectData } from "../../../Data/ProjectData";
 
 export default function page() {

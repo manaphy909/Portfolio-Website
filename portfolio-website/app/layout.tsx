@@ -27,10 +27,27 @@ function Header() {
             Zayd Chowdhury
           </span>
         </Link>
-        <nav className="ml-auto space-x-4 flex items-center">
-          <Link href="/Portfolio">Portfolio</Link>
-          <Link href="/Library">Library</Link>
-          <Link href="/Contact">Contact</Link>
+        <nav className="ml-auto space-x-8 flex items-center flex-col lg:flex-row">
+          <Link
+            href="/Documents/Zayd_Chowdhury_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:bg-(--brand-palette-1) rounded px-2"
+          >
+            Resume
+          </Link>
+          <Link
+            href="/Portfolio"
+            className="hover:bg-(--brand-palette-1) rounded px-2"
+          >
+            Portfolio
+          </Link>
+          <Link
+            href="/About"
+            className="hover:bg-(--brand-palette-1) rounded px-2"
+          >
+            About
+          </Link>
         </nav>
       </div>
     </header>
