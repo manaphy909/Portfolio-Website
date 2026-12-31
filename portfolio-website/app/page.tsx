@@ -2,9 +2,55 @@ import Image from "next/image";
 import Carousel from "./Components/Carousel";
 import { ProjectData } from "./Data/ProjectData";
 
+function Divider({ title }: { title: string }) {
+  return (
+    <div
+      id="Divider"
+      className="flex flex-row justify-center items-center pt-4 font-gaegu text-(--brand-palette-1)"
+    >
+      <h1 className="flex items-center gap-2 text-5xl md:text-8xl text-center">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          strokeWidth="1.5"
+          stroke="currentColor"
+          className="w-10 h-10 md:w-16 md:h-16 shrink-0"
+          aria-hidden="true"
+        >
+          <path
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3"
+          />
+        </svg>
+        <span>{title}</span>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          strokeWidth="1.5"
+          stroke="currentColor"
+          className="w-10 h-10 md:w-16 md:h-16 shrink-0"
+          aria-hidden="true"
+        >
+          <path
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3"
+          />
+        </svg>
+      </h1>
+    </div>
+  );
+}
+
 function Namecard() {
   return (
-    <div className="relative flex justify-center items-center w-full h-screen overflow-hidden font-gaegu">
+    <div
+      id="Namecard"
+      className="relative flex justify-center items-center w-full h-[80vh] overflow-hidden font-gaegu"
+    >
       <video
         src="/Videos/HighlightReel.mp4"
         preload="metadata"
@@ -24,16 +70,18 @@ function Namecard() {
         <hr className="w-full my-2 h-px border-0 bg-(--brand-palette-5)" />
         <div className="container flex items-center justify-center space-x-4">
           <a
+            href="/Documents/Zayd_Chowdhury_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-3xl text-(--brand-palette-1) px-3 py-2 text-xl md:text-2xl underline underline-offset-2"
+          >
+            Resume
+          </a>
+          <a
             href="/Portfolio"
             className="rounded-3xl text-(--brand-palette-1) px-3 py-2 text-xl md:text-2xl underline underline-offset-2"
           >
             Portfolio
-          </a>
-          <a
-            href="/Library"
-            className="rounded-3xl text-(--brand-palette-1) px-3 py-2 text-xl md:text-2xl underline underline-offset-2"
-          >
-            Library
           </a>
         </div>
       </div>
@@ -43,7 +91,10 @@ function Namecard() {
 
 function About() {
   return (
-    <div className="flex flex-col md:flex-row md:items-center bg-(--brand-palette-4) p-8 gap-6">
+    <div
+      id="About"
+      className="flex flex-col md:flex-row md:items-center p-8 gap-6"
+    >
       <div className="md:w-1/4">
         <Image
           src="/Images/Headshot.jpg"
@@ -78,7 +129,7 @@ function About() {
 
 function Contact() {
   return (
-    <section className="bg-(--brand-palette-3) px-6 p-16">
+    <section id="Contact" className="px-6 p-16">
       <div className="mx-auto max-w-4xl text-center font-gaegu text-4xl md:text-8xl text-(--brand-palette-6)">
         <h2 className="text-(--brand-palette-5)">Contact Me</h2>
         <div className="mx-auto mt-10 grid w-full max-w-2xl justify-center items-center gap-6 text-left sm:grid-cols-2">
@@ -106,7 +157,7 @@ function Contact() {
           </a>
           <a
             className="group flex w-full max-w-sm min-w-0 items-center gap-4 hover:text-(--brand-palette-1)"
-            href="(626)-215-7223"
+            href="tel:(626)-215-7223"
           >
             <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl transition-transform">
               <svg
@@ -177,11 +228,18 @@ function Contact() {
 
 export default function Home() {
   return (
-    <div className="bg-(--brand-palette-2)">
+    <div>
       <Namecard />
-      <Carousel projectList={ProjectData} />
-      <About />
-      <Contact />
+      <div className="bg-(--brand-palette-2)">
+        <Divider title="Projects" />
+        <Carousel projectList={ProjectData} />
+      </div>
+      <div className="bg-(--brand-palette-4)">
+        <About />
+      </div>
+      <div className="bg-(--brand-palette-3)">
+        <Contact />
+      </div>
     </div>
   );
 }

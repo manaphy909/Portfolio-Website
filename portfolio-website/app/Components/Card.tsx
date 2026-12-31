@@ -70,14 +70,26 @@ export function Card({ project }: { project: Project }) {
       {/* Project Thumbnail */}
       <div className="w-full md:shrink-0 md:w-1/2">
         <div className="overflow-hidden rounded-md border-4 border-(--brand-palette-5)">
-          <Image
-            src={project.thumbnail}
-            alt={project.title}
-            loading="eager"
-            width={600}
-            height={338}
-            className="h-full w-full object-cover"
-          />
+          {project?.footage !== undefined ? (
+            <video
+              src={project.footage}
+              preload="metadata"
+              autoPlay
+              muted
+              loop
+              playsInline
+              className="aspect-video object-cover"
+            />
+          ) : project.screenshots?.[0] !== undefined ? (
+            <Image
+              src={project.screenshots[0]}
+              alt={project.title}
+              loading="eager"
+              width={1920}
+              height={1080}
+              className="aspect-video object-cover"
+            />
+          ) : null}
         </div>
       </div>
     </article>

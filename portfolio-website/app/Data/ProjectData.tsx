@@ -16,7 +16,8 @@ export interface Project {
   about_description: string;
   contributions: string[];
   thumbnail: string;
-  gameplay?: string;
+  footage?: string;
+  screenshots?: string[];
   url?: string;
   tags: string[];
   WIP: boolean;
@@ -34,7 +35,8 @@ export const ProjectData: Project[] = [
       "Refactored entity architecture, rendering/graphics systems, and scene management to provide teammates a clean, extensible foundation.",
       "Implemented matrix-math box/mouse collision detection, resolution-scalable inputs, and QA-driven refinements for microgames and quick-time events.",
     ],
-    thumbnail: "/Images/AstralAssistant.png",
+    footage: "/Videos/AstralAssistant_Footage.mp4",
+    thumbnail: "/Images/AstralAssistant_thumbnail.png",
     url: "/Portfolio/Projects/AstralAssistant",
     tags: ["C++"],
     WIP: true,
@@ -52,7 +54,8 @@ export const ProjectData: Project[] = [
       "Implemented shared-keyboard local two-player combat and PaperZD animation state graphs/transitions.",
       "Created test dummy actors and collision/hit scenarios to validate mechanics and gameplay feel.",
     ],
-    thumbnail: "/Images/Blastphemy.png",
+    footage: "/Videos/BlastphemyFootage.mp4",
+    thumbnail: "/Images/Blastphemy_thumbnail.png",
     url: "/Portfolio/Projects/Blastphemy",
     tags: ["Unreal Engine 5", "Blueprints"],
     WIP: false,
@@ -69,7 +72,8 @@ export const ProjectData: Project[] = [
       "Implemented automated build verification via GitHub Actions alongside telemetry and test harnesses (entity snapshots, FPS tracking, behavior simulations) to catch regressions early.",
       "Led quarterly milestone reviews with faculty to incorporate feedback and direct upcoming engineering and design priorities.",
     ],
-    thumbnail: "/Images/ManiaMaker.png",
+    footage: "/Videos/ManiaMaker_Footage.mp4",
+    thumbnail: "/Images/ManiaMaker_thumbnail.png",
     url: "/Portfolio/Projects/ManiaMaker",
     tags: ["Unreal Engine 5", "Blueprints"],
     WIP: false,
@@ -85,7 +89,8 @@ export const ProjectData: Project[] = [
       "Built RuleTile grid systems and intuitive asset-spawning interfaces so teammates could place and iterate on content easily.",
       "Engineered tick-based beat synchronization and tag-driven object-oriented architecture for maintainable feature expansion.",
     ],
-    thumbnail: "/Images/GrandGrooveGala.webp",
+    footage: "/Videos/GrandGrooveGala_Footage.mp4",
+    thumbnail: "/Images/GrandGrooveGala_thumbnail.png",
     url: "/Portfolio/Projects/GrandGrooveGala",
     tags: ["Unity", "C#"],
     WIP: false,
@@ -96,11 +101,12 @@ export const ProjectData: Project[] = [
     team_size: 5,
     time_spent: "Jul 2026",
     about_description:
-      "Rapidly prototyped core simulation mechanics in a 4-day jam alongside artists and developers, with a cross-disciplinary 5-person team",
+      "Rapidly prototyped core simulation mechanics in a 4-day jam alongside artists and developers, with a cross-disciplinary 5-person team.",
     contributions: [
       "Engineered Unity NavMesh pathfinding, behavior trees, and domino-effect player instructions for dynamic AI roaming and task prioritization.",
       "Built character-state architecture, event-driven collisions, and timer-based cooldowns to prevent conflicting status updates.",
     ],
+    screenshots: ["/Images/IPES_Prisoners.png"],
     thumbnail: "/Images/IPES.png",
     tags: ["Unity", "C#"],
     WIP: false,

@@ -28,6 +28,9 @@
   font-style: normal;
 }
 
+html {
+  scroll-behavior: smooth;
+}
 
 @media (prefers-color-scheme: light) {
   :root {

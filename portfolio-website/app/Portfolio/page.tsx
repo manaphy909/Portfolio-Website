@@ -27,20 +27,33 @@ export default function Page({
   );
 
   return (
-    <div className="bg-(--brand-palette-4) min-h-screen py-8 font-gaegu">
-      <h1 className="flex justify-center items-center text-(--brand-palette-6) text-8xl pb-4">
-        Portfolio
-      </h1>
+    <div className="bg-(--brand-palette-4) min-h-screen font-gaegu">
+      {/* Hero Section */}
+      <div className="relative flex justify-center items-center h-80">
+        <video
+          src="/Videos/HighlightReel.mp4"
+          preload="metadata"
+          autoPlay
+          muted
+          loop
+          playsInline
+          className="absolute inset-0 w-full h-full object-cover brightness-25"
+        />
+        <h1 className="text-(--brand-palette-1) text-6xl md:text-8xl z-20">
+          Portfolio
+        </h1>
+      </div>
 
-      {/* Filter Sidebar */}
-      <div className="border-2 rounded-lg w-full h-60 lg:size-96 shrink-0 p-4 flex flex-col justify-between font-gaegu bg-white lg:fixed lg:right-0">
-        <div>
+      {/* Main Content Wrapper */}
+      <div className="flex flex-col lg:flex-row-reverse items-start gap-8 p-6 md:p-12">
+        {/* Filter Sidebar */}
+        <aside className="border-2 rounded-lg w-full lg:w-80 xl:w-96 h-fit shrink-0 p-5 bg-white lg:sticky lg:top-24 z-10">
           <div className="flex justify-between items-center mb-3">
             <h3 className="font-bold text-2xl">Filter by tag</h3>
             {filters.length > 0 && (
               <button
                 onClick={() => setFilters([])}
-                className="text-sm underline text-gray-500 hover:text-black"
+                className="text-sm underline text-gray-500 hover:text-black cursor-pointer"
               >
                 Clear all
               </button>
@@ -54,7 +67,7 @@ export default function Page({
                 <button
                   key={tag}
                   onClick={() => toggleFilter(tag)}
-                  className={`text-white rounded-full px-4 py-2 transition-opacity ${
+                  className={`text-white rounded-full px-4 py-1.5 transition-opacity cursor-pointer ${
                     filters.length > 0 && !isSelected
                       ? "opacity-40"
                       : "opacity-100"
@@ -66,18 +79,16 @@ export default function Page({
               );
             })}
           </div>
-        </div>
-      </div>
+        </aside>
 
-      <div className="flex flex-row gap-8 p-12 lg:px-12 lg:py-0">
         {/* Project Grid */}
-        <div className="w-full lg:w-4/5 grid grid-cols-1 md:grid-cols-3 place-items-center gap-16">
+        <main className="w-full flex-1 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 place-items-center gap-12">
           {filteredProjects.map((project) => (
-            <div key={project.title}>
+            <div key={project.title} className="w-full flex justify-center">
               <MiniCard project={project} />
             </div>
           ))}
-        </div>
+        </main>
       </div>
     </div>
   );
