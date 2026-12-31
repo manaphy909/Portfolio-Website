@@ -28,7 +28,6 @@ export default function Page({
 
   return (
     <div className="bg-(--brand-palette-4) min-h-screen font-gaegu">
-      {/* Hero Section */}
       <div className="relative flex justify-center items-center h-80">
         <video
           src="/Videos/HighlightReel.mp4"
@@ -44,9 +43,7 @@ export default function Page({
         </h1>
       </div>
 
-      {/* Main Content Wrapper */}
       <div className="flex flex-col lg:flex-row-reverse items-start gap-8 p-6 md:p-12">
-        {/* Filter Sidebar */}
         <aside className="border-2 rounded-lg w-full lg:w-80 xl:w-96 h-fit shrink-0 p-5 bg-white lg:sticky lg:top-24 z-10">
           <div className="flex justify-between items-center mb-3">
             <h3 className="font-bold text-2xl">Filter by tag</h3>
@@ -81,7 +78,6 @@ export default function Page({
           </div>
         </aside>
 
-        {/* Project Grid */}
         <main className="w-full flex-1 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 place-items-center gap-12">
           {filteredProjects.map((project) => (
             <div key={project.title} className="w-full flex justify-center">
